@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>Message Me</title>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-primary">
+      <div class="container">
+        <a class="navbar-brand text-white fs-3" href="#">Expense Tracker</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavAltMarkup"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-end"
+          id="navbarNavAltMarkup"
+        >
+          <div class="navbar-nav">
+            <a class="nav-link active text-white" href="#">Home</a>
+            <a class="nav-link text-white" href="#">About</a>
+            <a class="nav-link text-white" href="#">Contact</a>
+            <a class="nav-link disabled text-white" href="#">Disabled</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="border">
+            <h2 class="w-100 bg-primary text-white p-3 fs-5">Tracker</h2>
+            <div class="p-3">
+              <form id="pengeluaranForm">
+                <div class="mb-3">
+                  <div id="warning"></div>
+                  <label for="name" class="form-label">Nama Pengeluaran</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="namaPengeluaran"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label for="message" class="form-label">Nominal</label>
+                  <input
+                    type="number"
+                    class="form-control"
+                    id="nominalPengeluaran"
+                    rows="3"
+                  />
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  Submit
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-8">
+          <div class="border w-100 h-100">
+            <div class="bg-primary text-white p-3">
+              <h2 class="fs-5 m-0">Pengeluaran</h2>
+            </div>
+
+            <div class="p-3">
+              <ul id="pengeluaranList" class="list-group"></ul>
+              <div class="card bg-danger text-white">
+                <div class="card-body text-center">
+                  <small>Total Pengeluaran</small>
+
+                  <h1 id="pengeluaran" class="display-6 fw-bold mb-0"></h1>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
