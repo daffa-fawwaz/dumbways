@@ -9,7 +9,8 @@ let objectArrayPengeluaran =
 form.addEventListener("submit", function (e) {
   e.preventDefault();
   const namaPengeluaran = document.getElementById("namaPengeluaran").value;
-  const nominalPengeluaran = document.getElementById("nominalPengeluaran").value;
+  const nominalPengeluaran =
+    document.getElementById("nominalPengeluaran").value;
 
   if (namaPengeluaran == "") {
     warning.innerHTML = `
@@ -24,7 +25,7 @@ form.addEventListener("submit", function (e) {
   if (nominalPengeluaran == "") {
     warning.innerHTML = `
     <div class="alert alert-danger alert-dismissible fade show mb-3">
-    Nama pengeluaran wajib diisi
+        Nama pengeluaran wajib diisi
     </div>
     `;
     form.reset();
@@ -33,7 +34,7 @@ form.addEventListener("submit", function (e) {
 
   insertData();
   renderPengeluaran();
-  pengeluaran.innerHTML = hitungPengeluaran();
+  hitungPengeluaran();
   form.reset();
 
   function insertData() {
@@ -53,7 +54,7 @@ function hitungPengeluaran() {
   for (object of objectArrayPengeluaran) {
     total += Number(object.nominal);
   }
-  return formatRupiah(total);
+  return (pengeluaran.innerHTML = formatRupiah(total));
 }
 
 function renderPengeluaran() {
@@ -82,4 +83,4 @@ function formatRupiah(angka) {
 }
 
 renderPengeluaran();
-pengeluaran.innerHTML = hitungPengeluaran();
+hitungPengeluaran();
